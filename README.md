@@ -4,7 +4,7 @@
 Lihat desain website:
 ## Desain Figma
 
-(https://www.figma.com/design/97kJp53cW6ZAulXNnsCuSL/Untitled?node-id=0-1&t=KntVO0G4rP8HBv1a-1)
+[Tampilan Figma](https://www.figma.com/design/97kJp53cW6ZAulXNnsCuSL/Untitled?node-id=0-1&t=KntVO0G4rP8HBv1a-1)
 
 ## Website
-( https://alfinnuhaaaaa.github.io/website-Plantyy/)
+Lihat website: [Tampilan website]( https://alfinnuhaaaaa.github.io/website-Plantyy/)
